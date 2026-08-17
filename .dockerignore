@@ -1,0 +1,11 @@
+# Build artifacts and VCS noise must not leak into the build context.
+.git/
+.gitignore
+*.test
+*.out
+bin/
+dist/
+README.md
+Dockerfile
+.dockerignore
+Makefile

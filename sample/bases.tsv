@@ -1,0 +1,9 @@
+base_id	country	capacity	energy_price	tax_rate	labor_rate	subsidy	transform_weeks
+DE01	Germany	120000	0.28	0.19	42.50	1500000	16
+DE02	Germany	80000	0.27	0.19	40.00	1100000	24
+FR01	France	90000	0.25	0.20	38.00	1200000	20
+FR02	France	60000	0.24	0.20	36.50	800000	30
+ES01	Spain	80000	0.22	0.21	30.00	900000	120
+ES02	Spain	50000	0.21	0.21	28.50	600000	18
+IT01	Italy	70000	0.30	0.22	34.00	0	10
+IT02	Italy	45000	0.29	0.22	32.00	300000	14
