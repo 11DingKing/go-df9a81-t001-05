@@ -296,6 +296,9 @@ func Write(ctx context.Context, path, format string, d Data, w io.Writer) error 
 		return apperr.NewInternal("REPORT_TMP_CHMOD", "failed to set report permissions", err)
 	}
 	if err := os.Rename(tmpName, path); err != nil {
+		// The scratch file still exists when the swap fails, so it must be
+		// removed here too; otherwise every failed run leaks one.
+		cleanup()
 		return apperr.NewInternal("REPORT_RENAME", "failed to replace report file", err)
 	}
 	return nil
